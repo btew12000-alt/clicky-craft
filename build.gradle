@@ -1,0 +1,15 @@
+plugins { id 'net.fabricmc.fabric-loom-remap' version '1.19-SNAPSHOT' }
+
+version = '1.0.0'
+base { archivesName = 'ClickyCraft-1.21.11' }
+
+repositories { maven { url = 'https://maven.terraformersmc.com/releases/' } }
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modCompileOnly('com.terraformersmc:modmenu:17.0.0-beta.2') { transitive = false }
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 21 }

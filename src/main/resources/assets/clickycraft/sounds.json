@@ -1,0 +1,40 @@
+{
+ "key": {
+  "sounds": [
+   "clickycraft:key1",
+   "clickycraft:key2",
+   "clickycraft:key3",
+   "clickycraft:key4"
+  ]
+ },
+ "space": {
+  "sounds": [
+   "clickycraft:space"
+  ]
+ },
+ "enter": {
+  "sounds": [
+   "clickycraft:enter"
+  ]
+ },
+ "backspace": {
+  "sounds": [
+   "clickycraft:backspace"
+  ]
+ },
+ "modifier": {
+  "sounds": [
+   "clickycraft:modifier"
+  ]
+ },
+ "left": {
+  "sounds": [
+   "clickycraft:left"
+  ]
+ },
+ "right": {
+  "sounds": [
+   "clickycraft:right"
+  ]
+ }
+}
